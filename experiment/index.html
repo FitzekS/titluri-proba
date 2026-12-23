@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studiu despre știri online</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{color-scheme:light;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8ecee);--mut:light-dark(#5b6168,#9aa4aa);--ac:light-dark(#0b5d63,#5fc3c9);--line:light-dark(#d9dde0,#26333a);--card:light-dark(#f6f8f8,#132024)}
+
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.1;margin:0 0 .4em}
+button{font:600 16px/1 system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.pri{background:var(--ac);border-color:var(--ac);color:#fff}button:focus-visible,input:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}.wrap{max-width:1240px;margin:0 auto;padding:20px 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<div role="note" style="background:#7a1f1f;color:#fff;padding:10px 16px;font-weight:600">Versiune de probă tehnică, cu titluri inventate. Nu este studiul și nu recrutează participanți.</div>
+<style>
+header{border-bottom:1px solid var(--line)}header .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between}
+header h1{font-size:clamp(26px,4vw,40px)}.note{color:var(--mut);font-size:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:28px}.grid.solo{grid-template-columns:minmax(0,1fr)}@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.phone{max-width:560px;margin:0 auto;width:100%}
+.panel{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--card)}
+.panel ul{padding-left:20px;margin:8px 0}.panel li{overflow-wrap:anywhere}.chk{display:flex;gap:10px;align-items:flex-start;margin:14px 0}.chk input{flex:0 0 22px;width:22px;height:22px;margin-top:2px}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px 16px 14px;margin:0 0 14px;background:var(--bg)}
+.card.done{opacity:.5}.src{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--mut);margin-bottom:8px}
+.logo{width:28px;height:28px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font:600 13px system-ui,sans-serif}
+.card h3{font:600 19px/1.3 system-ui,sans-serif;margin:0 0 6px}.card p{margin:0 0 12px;color:var(--mut)}
+.acts{display:flex;gap:10px;flex-wrap:wrap}.chosen{font-size:14px;color:var(--ac);font-weight:600}
+.prog{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:6px 0 16px}.prog i{display:block;height:100%;background:var(--ac);width:0}
+.q{border-top:1px solid var(--line);padding:14px 0}.q h3{font:600 17px/1.3 system-ui,sans-serif;margin:0 0 8px}
+.q label{display:block;font-size:14px;color:var(--mut);margin:8px 0 4px}input[type=range]{width:100%;height:32px}
+.lik{display:flex;gap:6px;flex-wrap:wrap}.lik button{min-width:44px;padding:0}.lik button[aria-pressed=true]{background:var(--ac);color:#fff;border-color:var(--ac)}
+pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13px;max-height:280px;overflow:auto}
+[hidden]{display:none!important}
+@media(max-width:380px){.lik{gap:5px}.lik button{min-width:36px}}
+</style>
+<header><div class="wrap"><h1>Știri din feed</h1></div></header>
+<main class="wrap grid solo" id="main">
+<section class="phone">
+ <div id="start" class="panel">
+  <h2>Studiu despre știri online</h2>
+  <p>Vă invităm să participați la un studiu al Facultății de Comunicare și Relații Publice, SNSPA, despre modul în care cititorii evaluează și aleg știrile în funcție de titlu. Studiul este destinat adulților de minimum 18 ani care înțeleg limba română. Durează aproximativ 12 minute.</p>
+  <ul>
+   <li><b>Ce veți face:</b> veți vedea un feed simulat cu 24 de știri și veți alege, pentru fiecare postare, „Distribui” sau „Mai departe”, apoi veți răspunde la câteva întrebări scurte. Apăsarea butonului „Distribui” este o alegere în cadrul studiului și nu publică nimic în conturile dumneavoastră sau pe rețelele sociale.</li>
+   <li><b>Ce date păstrăm:</b> răspunsurile, ordinea afișării, timpul de răspuns și un cod de participant fără nume. Nu solicităm numele, datele de contact sau date sensibile și nu înregistrăm adresa IP în fișierul de date. Răspunsurile sunt trimise prin serviciul DataPipe, care le procesează pe servere din SUA, și sunt stocate în Google Drive, într-un cont instituțional al SNSPA, cu acces restricționat la echipa de cercetare.</li>
+   <li><b>Cum folosim rezultatele:</b> le publicăm la nivel de grup. Setul de date anonimizat poate fi publicat într-un depozit deschis, pentru verificarea rezultatelor, fără elemente care să vă identifice.</li>
+   <li><b>Participarea este voluntară.</b> Puteți refuza să începeți sau vă puteți retrage în orice moment, prin închiderea paginii, fără să explicați decizia și fără nicio consecință.</li>
+   <li><b>Dacă închideți pagina înainte de final,</b> răspunsurile date până atunci pot fi salvate automat, dar nu sunt incluse în analiză.</li>
+   <li><b>Riscuri:</b> participarea nu implică riscuri sau efecte adverse cunoscute.</li>
+   <li><b>Întrebări</b> despre studiu și despre utilizarea răspunsurilor: Sebastian Fitzek, sebastian.fitzek@comunicare.ro.</li>
+  </ul>
+  <label class="chk"><input type="checkbox" id="ok18"><span>Confirm că am cel puțin 18 ani, am citit și am înțeles informațiile de mai sus și sunt de acord să particip voluntar.</span></label>
+  <div class="acts"><button class="pri" id="go" disabled>Încep studiul</button></div>
+  <p id="goErr" hidden>Știrile nu au putut fi încărcate. Verificați conexiunea și încercați din nou.</p>
+ </div>
+ <div id="feed" hidden><div class="note" id="pt"></div><div class="prog"><i id="pb"></i></div><div id="cards"></div></div>
+ <div id="sec" hidden><h2>Câteva întrebări despre știrile văzute</h2><p class="note">Pentru fiecare titlu, mutați cursorul și alegeți un număr.</p><div id="qs"></div><button class="pri" id="fin" disabled>Trimite răspunsurile</button></div>
+ <div id="dem" hidden><h2>Câteva întrebări despre dumneavoastră</h2><p class="note">Întrebările sunt opționale. Puteți alege „Prefer să nu răspund” sau puteți trece mai departe fără răspuns.</p><div id="dq"></div><button class="pri" id="demfin">Trimite răspunsurile</button></div>
+ <div id="end" class="panel" hidden><h2>Vă mulțumim</h2><p id="endMsg">Răspunsurile au fost înregistrate.</p><button id="retry" hidden>Încearcă din nou salvarea</button><p id="debrief" style="border-top:1px solid var(--line);margin:18px 0 0;padding-top:16px">Titlurile pe care le-ați văzut au fost reformulate de cercetători pornind de la știri reale, publicate în 2026; faptele nu au fost modificate. Sursa „Știri RO” este fictivă. Studiul compară titlurile care spun ce s-a întâmplat cu titlurile care păstrează informația principală pentru articol.</p></div>
+</section>
+</main>
+<script>
+{
+const CFG={mode:'collect',pipe:'FeAhyl5BQxrN',bank:'PROBA-2026-12-22',endpoint:'https://pipe.jspsych.org/api/data/',key:'fb_state_v1_proba'};
+let ITEMS=[],NI=0,H=0,SEC=[];const setItems=x=>{ITEMS=x;NI=x.length;H=NI/2;SEC=[0,1,2,3,H,H+1,H+2,H+3]};
+const DEM=[{k:'age_group',q:'Grupa de vârstă',o:['18-24','25-34','35-44','45-54','55-64','65 de ani sau peste']},
+ {k:'gender',q:'Genul',o:['Feminin','Masculin','Altă variantă']},
+ {k:'education',q:'Nivelul de educație',o:['Liceu sau mai puțin','Studii postliceale','Licență','Master sau doctorat']},
+ {k:'news_social_freq',q:'Cât de des citiți știri pe rețelele sociale?',o:['Zilnic','De câteva ori pe săptămână','Mai rar','Niciodată']}];
+const NR='Prefer să nu răspund';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fnv=s=>{let h=0x811c9dc5;for(const ch of s){h^=ch.codePointAt(0);h=Math.imul(h,0x01000193)>>>0}return h.toString(16).padStart(8,'0')};
+const rng=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const rid=()=>{const b=new Uint8Array(6);crypto.getRandomValues(b);return 'R'+[...b].map(x=>x.toString(16).padStart(2,'0')).join('')};
+const now=()=>new Date().toISOString();
+const fresh=()=>({v:1,stage:'start',pid:null,list:null,seed:null,order:[],i:0,resp:{},sec:{},dem:{},shown:{},started:null,finished:null,reloads:0,partials:0,lastPartialN:-1,saved:false});
+let S=fresh();
+const qpid=(()=>{try{return new URLSearchParams(location.search).get('PROLIFIC_PID')}catch(_){return null}})();
+const cond=k=>ITEMS[k].c;
+const headline=k=>ITEMS[k].t;
+const stimv=k=>`${CFG.bank}:${ITEMS[k].id}:${cond(k)}:${fnv(headline(k)+'|'+ITEMS[k].intro)}`;
+function persist(){try{localStorage.setItem(CFG.key,JSON.stringify(S))}catch(_){}}
+function load(){try{const t=localStorage.getItem(CFG.key);return t?JSON.parse(t):null}catch(_){return null}}
+async function iaLista(){try{const list=crypto.getRandomValues(new Uint8Array(1))[0]<128?'A':'B';const r=await fetch(`liste/${list==='A'?1:2}.json`);return r.ok?{list,items:await r.json()}:null}catch(_){return null}}
+async function begin(){$('go').disabled=true;const L=await iaLista();if(!L||!L.items){$('go').disabled=false;$('goErr').hidden=false;return}
+ $('goErr').hidden=true;setItems(L.items);S=fresh();S.pid=qpid||rid();S.list=L.list;S.items=L.items;S.seed=crypto.getRandomValues(new Uint32Array(1))[0];
+ const r=rng(S.seed),o=[...ITEMS.keys()];for(let j=o.length-1;j>0;j--){const k=Math.floor(r()*(j+1));[o[j],o[k]]=[o[k],o[j]]}
+ S.order=o;S.stage='feed';S.started=now();persist();render()}
+function card(k){const done=S.resp[k];
+ return `<article class="card${done?' done':''}"><div class="src"><span class="logo">ȘR</span><span>Știri RO</span></div><h3>${esc(headline(k))}</h3><p>${esc(ITEMS[k].intro)}</p>${done?`<div class="chosen">${done.choice==='share'?'Ai ales: Distribui':'Ai ales: Mai departe'}</div>`:`<div class="acts"><button class="pri" data-k="${k}" data-c="share">Distribui</button><button data-k="${k}" data-c="skip">Mai departe</button></div>`}</article>`}
+function csv(){const H=['participant_id','bank_version','list','seed','status','position','story_id','tema','condition','stim_version','headline_shown','intro_shown','choice','rt_ms','choice_time','intent_0_100','cred_1_7','age_group','gender','education','news_social_freq','reloads','started','finished'];
+ const st=S.finished?'complete':'partial',rows=[H];
+ S.order.forEach((k,p)=>{const r=S.resp[k]||{},s=S.sec[k]||{};rows.push([S.pid,CFG.bank,S.list,S.seed,st,p+1,ITEMS[k].id,ITEMS[k].tema,cond(k),stimv(k),headline(k),ITEMS[k].intro,r.choice||'',r.rt??'',r.at||'',s.int??'',s.cred??'',...DEM.map(d=>(S.dem||{})[d.k]||''),S.reloads,S.started||'',S.finished||''])});
+ return rows.map(r=>r.map(x=>{x=String(x);return /[",\n]/.test(x)?'"'+x.replace(/"/g,'""')+'"':x}).join(',')).join('\n')}
+async function post(name,keep){if(CFG.mode!=='collect')return true;
+ const data=csv();let fn=name;
+ for(let a=0;a<3;a++){try{const r=await fetch(CFG.endpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'*/*'},body:JSON.stringify({experimentID:CFG.pipe,filename:fn,data}),keepalive:!!keep});if(r.ok)return true;
+   if(!keep&&r.status===400){const e=await r.json().catch(()=>({}));if(e.error==='FILE_EXISTS'){fn=name.replace(/\.csv$/,`_r${Date.now().toString(36)}.csv`);await new Promise(z=>setTimeout(z,300));continue}}}catch(_){}
+  if(keep)return false;await new Promise(z=>setTimeout(z,800*(a+1)))}return false}
+async function saveFinal(){$('endMsg').textContent='Se salvează răspunsurile...';$('retry').hidden=true;
+ const ok=await post(`${S.pid}_complete.csv`,false);S.saved=ok;persist();
+ $('endMsg').textContent=ok?'Răspunsurile au fost salvate. Puteți închide pagina.':'Răspunsurile nu au putut fi salvate. Verificați conexiunea și apăsați butonul de mai jos.';$('retry').hidden=ok}
+function render(){
+ for(const s of['start','feed','sec','dem','end'])$(s).hidden=S.stage!==s;
+ const n=Object.keys(S.resp).length;
+ if(S.stage==='feed'){const k=S.order[S.i];if(S.shown[k]==null){S.shown[k]=Date.now();persist()}
+  $('pt').textContent=`Postarea ${S.i+1} din ${NI}`;$('pb').style.width=(n/NI*100)+'%';
+  $('cards').innerHTML=S.order.slice(0,S.i+1).map(card).join('');
+  if(S.i>0)$('cards').lastElementChild?.scrollIntoView({block:'nearest',behavior:'smooth'})}
+ if(S.stage==='sec'){$('qs').innerHTML=SEC.map(k=>{const v=S.sec[k]||{};
+  return `<div class="q"><h3>${esc(headline(k))}</h3><label for="i${k}">Cât de probabil este să distribuiți această știre? (0 = deloc, 100 = sigur) <b id="v${k}">${v.int??'nesetat'}</b></label><input type="range" id="i${k}" min="0" max="100" step="1" value="${v.int??50}" data-k="${k}"><label>Cât de credibilă vi se pare știrea? (1 = deloc, 7 = foarte)</label><div class="lik">${[1,2,3,4,5,6,7].map(x=>`<button data-cr="${k}" data-x="${x}" aria-pressed="${v.cred===x}">${x}</button>`).join('')}</div></div>`}).join('');
+  checkFin()}
+ if(S.stage==='dem'){const v=S.dem||{};$('dq').innerHTML=DEM.map(d=>`<div class="q"><h3>${d.q}</h3><div class="lik">${[...d.o,NR].map(x=>`<button data-dk="${d.k}" data-x="${esc(x)}" aria-pressed="${v[d.k]===x}" style="padding:0 12px">${esc(x)}</button>`).join('')}</div></div>`).join('')}}
+const checkFin=()=>{$('fin').disabled=!SEC.every(k=>S.sec[k]&&S.sec[k].int!=null&&S.sec[k].cred)};
+$('ok18').onchange=e=>{$('go').disabled=!e.target.checked};
+$('go').onclick=async()=>{await begin();if(S.stage!=='start')window.scrollTo?.(0,0)};
+$('cards').onclick=e=>{const b=e.target.closest('button[data-k]');if(!b)return;const k=+b.dataset.k;if(S.resp[k]||k!==S.order[S.i])return;
+ S.resp[k]={choice:b.dataset.c,rt:Date.now()-(S.shown[k]||Date.now()),at:now()};if(S.i<NI-1)S.i++;else S.stage='sec';persist();render()};
+$('qs').oninput=e=>{const k=e.target.dataset.k;if(k==null)return;S.sec[k]={...(S.sec[k]||{}),int:+e.target.value};$('v'+k).textContent=e.target.value;persist();checkFin()};
+$('qs').onclick=e=>{const b=e.target.closest('button[data-cr]');if(!b)return;const k=b.dataset.cr;S.sec[k]={...(S.sec[k]||{}),cred:+b.dataset.x};persist();render()};
+$('fin').onclick=()=>{S.stage='dem';persist();render();window.scrollTo?.(0,0)};
+$('dq').onclick=e=>{const b=e.target.closest('button[data-dk]');if(!b)return;S.dem={...(S.dem||{}),[b.dataset.dk]:b.dataset.x};persist();render()};
+$('demfin').onclick=()=>{S.finished=now();S.stage='end';persist();render();saveFinal()};
+$('retry').onclick=()=>saveFinal();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='hidden'||!S.pid||S.finished)return;const n=Object.keys(S.resp).length;if(n===S.lastPartialN)return;
+ S.partials++;S.lastPartialN=n;persist();post(`${S.pid}_partial_${String(S.partials).padStart(2,'0')}.csv`,true)});
+const boot=d=>{const saved=(d&&d.stage)?d:load();if(saved&&saved.v===1&&saved.stage!=='start'&&saved.items){S=saved;setItems(S.items);if(S.stage!=='end'){S.reloads++;persist()}}render();if(S.stage==='end'&&CFG.mode==='collect'&&!S.saved)saveFinal()};
+boot(null);
+}
+</script>
+</body></html>
